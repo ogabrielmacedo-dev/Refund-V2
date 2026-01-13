@@ -1,0 +1,4 @@
+npm create vite@latest
+npm install tailwindcss @tailwindcss/vite
+npm i react-routers
+npm install react-router-dom
