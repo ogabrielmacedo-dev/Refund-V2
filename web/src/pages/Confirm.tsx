@@ -17,8 +17,8 @@ export function Confirm() {
 
 			<img src={okSvg} alt="Ícone de OK" className="w-28" />
 			<p className="text-sm text-gray-200 text-center">
-				Agora é apenas aguardar! Sua solicitação será analisada e, em breve,
-				osetor financeiro irá entrar em contato com você.
+				Agora é apenas aguardar! Sua solicitação será analisada e, em breve, o
+				setor financeiro irá entrar em contato com você.
 			</p>
 
 			<a

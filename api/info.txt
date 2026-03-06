@@ -1,0 +1,41 @@
+##### instalações
+
+npm i express@4.19.2
+npm i @types/express@5.0.0 -D
+npm i typescript@5.7.3 tsx@4.19.2 ts-node@10.9.2 -D
+npm i cors@2.8.5
+npm i @types/cors@2.8.17 -D
+npm i express-async-errors@3.1.1
+npm i zod@3.24.1
+npm i prisma@6.2.1 -D
+npm i @prisma/client@6.2.1
+npm i bcrypt@5.1.1
+npm i @types/bcrypt@5.0.2 -D
+npm i jsonwebtoken@9.0.2
+npm i @types/jsonwebtoken@9.0.7 -D
+npm i multer@1.4.5-lts.1
+npm i @types/multer@1.4.12 -D
+
+npx prisma init --datasource-provider sqlite
+npx prisma migrate dev --name create_tables
+npx prisma studio
+
+
+// usei no app.ts para testar o zod.
+app.get("/", (req, res) => {
+	const bodySchema = z.object({
+		age: z.number().min(18),
+	});
+
+	const { age } = bodySchema.parse(req.body);
+
+	res.send("Hello, World!");
+});
+
+----- ordem dos arquivos -----
+app.ts
+server.ts
+AppError.ts
+error-handling.ts
+schema.prisma // database/prisma.ts
+/controllers // /routes
